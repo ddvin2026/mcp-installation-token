@@ -1,0 +1,331 @@
+================================================================================
+MCP INSTALLATION TOKEN
+================================================================================
+
+Generated: 2026-02-11
+Repository: mcp-installation-token
+Owner: ddvin2026
+
+--------------------------------------------------------------------------------
+INSTALLATION TOKENS
+--------------------------------------------------------------------------------
+
+Token #1:
+  ID: mcp_token_0001
+  Key: wxHje0QYAWAWqFkhVrU3E0lKzpto9Vse7S5AMdNyNDqwWmBwpJRg4MO2CqqGIhjT
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #2:
+  ID: mcp_token_0002
+  Key: MqPnDoE1lCxtAzZtmLehsfxc6qF1VG22NffRFMjGtBD5BuyKd90B8IDVncpXIKbw
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #3:
+  ID: mcp_token_0003
+  Key: 6TrBDgm4mSlMSfk6E7muIxwGtWSeYdRnO9yN0gqYZndpQD9NphroNBq3j3EnwB9l
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #4:
+  ID: mcp_token_0004
+  Key: s91lttuap9pwHm5UvTneRQCcWOFUbEaftuvDmKtvxeYouUuIXmbuvFcTaPya55sH
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #5:
+  ID: mcp_token_0005
+  Key: 4E7ZMsDG9di4xJZLaVdMOcgdMr0Y8PyCVtSK8GkNC6FXOEdyqiSIDjkgjRjJ4rfY
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #6:
+  ID: mcp_token_0006
+  Key: Ha2FzXJeceYvxUUD0TpBbVKQ6Aha9KxzhMEKQPc9sejK9SiIbMUDEssmHeU3XcJj
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #7:
+  ID: mcp_token_0007
+  Key: 7lVlKWV98RI7TR81Jbx2aQSnfjatcdZXNR9IPeU7BUQKTHlBnBgpT2Nm4QmCRkqz
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #8:
+  ID: mcp_token_0008
+  Key: VuL649p3dxXRK4tQjwajrVReljJRFWOMVYb2d4qe9MSc12apwunbuUxv3knguN5Z
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #9:
+  ID: mcp_token_0009
+  Key: 36tYNabxb4wHnMSRfnOg5LITYYk18UQ3x2PIbdRcJP2989i4EQWxis8vApJxMqo5
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #10:
+  ID: mcp_token_0010
+  Key: pAdIMSpt4tgQBkNhZ73W8IAuYQedHWwS3tGDaXBVkR1v34OZg9gG6XXOkBP1UriT
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #11:
+  ID: mcp_token_0011
+  Key: ACjiCQKNbO0gQax7iBXX1cvyLZbIeDb8o4eDJvC0acK97R4DOlIDFlfCGzzuIdEU
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #12:
+  ID: mcp_token_0012
+  Key: 7vDMvCW0yrTDMjNPwoZHMmG71wUzOEoDCUQud9NRZPHlk2s4HUOSeccrBxVr5D0M
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #13:
+  ID: mcp_token_0013
+  Key: TMUk0s5Zrns1CQimEkv7IygMO3lTRi5WAihoClUmJcNbkhGhYS28AJshATiF1hPb
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #14:
+  ID: mcp_token_0014
+  Key: j4P9XYNGawftEXJHrSZbiNCuV00O7Zox4ho17Q3htjEHGyCoC9ZplB7kHMv93m0D
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #15:
+  ID: mcp_token_0015
+  Key: B0TcBsnOjaJajkBad3ePNAZKPHHv5vHqN74UCQ5KmlxIH7EUq6ZFC919QfpSon7R
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #16:
+  ID: mcp_token_0016
+  Key: IyMBnrkiT292MaPCYjMyuMM5H2yKN8x8dGMAkQKAc0nl9vxHYUSwglQaLpMzkajx
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #17:
+  ID: mcp_token_0017
+  Key: x0hcDfjRx7Cj5CgFkuGRe3NgQzIMoK0WSTNsuYSXkjZIKitZ6ZFez3UGzWGavo6d
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #18:
+  ID: mcp_token_0018
+  Key: BEno1wMQP8kz38FrVGMcmC2YZqOH0UBPbCiEKdguWqy31eVUZie4za3fLPOvSAQ1
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #19:
+  ID: mcp_token_0019
+  Key: LO8BjclwdoBGd4VULKXnfFdS5d2TYYZx6QyxzgXh36ZQKw6AVKi4pBOey5PwopW1
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #20:
+  ID: mcp_token_0020
+  Key: Q38g4csU7RsuYPfhMaImWdVFgC8dkvXLuG9Ep8CceFZ5rus8drTFVMFioRt3JeqS
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #21:
+  ID: mcp_token_0021
+  Key: EVFgRICuR4YAoSM3JJd0rk339LjPEzmw2dp7TzworfTujQ4C270AQt2AqQyGPV00
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #22:
+  ID: mcp_token_0022
+  Key: hHV0vyBNQn9WqxmEof69dGuUhr8RoD8DEYjwfIqC7HkhMUx8C9np0cWybsk6D3Ia
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #23:
+  ID: mcp_token_0023
+  Key: WtrdoLFKL4R4uQqQE4vtbcBAvMEiCy0Gg6lwt0OQTK70qWunCVtgqZ6rHs9SdQhN
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #24:
+  ID: mcp_token_0024
+  Key: yokdrS258NRFG0sh2WZqPs9lXbLGi5j28utP7DYCjZlkeQeJ0BpHzNy4R5JgJU2m
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #25:
+  ID: mcp_token_0025
+  Key: ssp4LJ1ZREUkcHMoqNeE3xyAh41ITg02hXAMKGbLdOjzVxJTg5qVVi9bDNmfMHiz
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #26:
+  ID: mcp_token_0026
+  Key: j5ok6Z5EY9Gs2Q9rgcIYAuxE7op3wRUyOFHjqnCPI4IdTcJjVKMkCL5ggFGmUo9A
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #27:
+  ID: mcp_token_0027
+  Key: 49wFhUYjoJVOi79EwBAazviasHwTeFprHfuMmyo59ifYCmHMHDETTOUgsfABuspM
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #28:
+  ID: mcp_token_0028
+  Key: iC6amZfBSsr0FoCUUTU4NStvUBQBISmsKOBrngJA3lohXmdiSdkKxzoPEB7MAVc9
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #29:
+  ID: mcp_token_0029
+  Key: dMhfrmNyUWRHpHlmc9PkFCTYYJxBT2OSBZjsPZlAtepsr9kZII11MwF3e6nuo2oh
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #30:
+  ID: mcp_token_0030
+  Key: CFzZ31luhPsZy37kIRP8OiAywgL4G9r6ucjFWHnTxJQymnAkm9rWaxvxCpSmVBwt
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #31:
+  ID: mcp_token_0031
+  Key: LqJWL1tWPZcCHAGrwY1pCEBjbKjUsiEENxb4S83NXU7sX3xzLWO6ehtOYrqGUJ55
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #32:
+  ID: mcp_token_0032
+  Key: O71TT07iEaDIFRgfqtfo2I5zTFDv1ViSXoTJuPdKnHu8jXJ8Wza4urZ0OaHfejG5
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #33:
+  ID: mcp_token_0033
+  Key: RlX9VyYogLlfIDa6aGd3WD7DrQuTD4Cbw0ywuIDYXTTN6Wa2mJ1swLDPs02iT9lU
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #34:
+  ID: mcp_token_0034
+  Key: MdeqGSuvAcmXea0jtpqoOk8dsNSrkaNtu6qzhP7gWNQmgvUQ7GPhkh2xi2Ifk5yR
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #35:
+  ID: mcp_token_0035
+  Key: LQEO88P3egykqECzc3qEgkwXX7WYeaYXiJMFHbeIIqXbkGyyA79liQ42nYNVOz0e
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #36:
+  ID: mcp_token_0036
+  Key: HDJCz31VB8MmR3k2dqrn7YPG29lmTQGng1VOTDYjPZ7HiXXp7s17v4cbhrTfGF59
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #37:
+  ID: mcp_token_0037
+  Key: BsqwDXJVQryDvFz5KrL31oGbiPNy72Xhj4Cc1Lpv7VfS70pIn2CdsEz5DffhUO0r
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #38:
+  ID: mcp_token_0038
+  Key: rsgZAzdkZ45DGk8tp9vQ0QN4vukterxyvCN0LGDjpf1LHpg9r0tkOg3iQ2FR3D9H
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #39:
+  ID: mcp_token_0039
+  Key: iEm7BdtPwnZpIK9rZHoiMpp0EOdCkkbnKF0bb5toCGfvFsl5UtmkHW79M5Nh2Hrj
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
+
+Token #40:
+  ID: mcp_token_0040
+  Key: CI95T8AW4JaZP6OtjBImU7iHGS5j0HMhjNwlQOHxZrRE45Evlm9afWP7nOsnLU8s
+  Type: Installation
+  Scope: read:packages, write:packages, admin:repo_hook
+  Created: 2026-02-11T05:03:07Z
+  Expires: 2027-02-11T05:03:07Z
